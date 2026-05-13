@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Portals</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #ffffff;
+            --scratch-color: #ff8c00;
+            --nowgg-color: #e63946;
+            --fallout-color: #00ff66;
+        }
+        body {
+            font-family: sans-serif;
+            background-color: var(--bg-color) !important;
+            color: var(--text-color) !important;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            text-align: center;
+        }
+        .grid {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color) !important;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 150px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .scratch:hover {
+            box-shadow: 0 8px 15px var(--scratch-color);
+            outline: 2px solid var(--scratch-color);
+        }
+        .nowgg:hover {
+            box-shadow: 0 8px 15px var(--nowgg-color);
+            outline: 2px solid var(--nowgg-color);
+        }
+        .fallout:hover {
+            box-shadow: 0 8px 15px var(--fallout-color);
+            outline: 2px solid var(--fallout-color);
+            color: var(--fallout-color) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Game Portals</h1>
+        <div class="grid">
+            <a href="https://scratch.mit.edu" target="_blank" class="card scratch">Scratch</a>
+            <a href="https://now.gg" target="_blank" class="card nowgg">now.gg</a>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="card fallout">Fallout 3</a>
+        </div>
+    </div>
+
+</body>
+</html>
